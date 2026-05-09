@@ -1,0 +1,24 @@
+{
+  "name": "app-login",
+  "version": "1.0.0",
+  "description": "Preciso de uma função capaz de receber duas entradas: Login e Senha. Ela deverá navegar em um lista pre-existente, com 3 usuários e então retornar o texto “Logado com sucesso.”, caso exista um usuário com login e senha iguais aos informados. Caso não exista um usuário com login e senha informados, uma mensagem dizendo “Usuário não encontrado.” deverá ser exibida.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiago-castilho/app-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/thiago-castilho/app-login/issues"
+  },
+  "homepage": "https://github.com/thiago-castilho/app-login#readme",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
