@@ -1,5 +1,4 @@
 /**
- * 
  * Preciso de uma função capaz de receber duas entradas: Login e Senha. 
  * Ela deverá navegar em um lista pre-existente, com 3 usuários e então 
  * retornar o texto “Logado com sucesso.”, caso exista um usuário com 
@@ -22,19 +21,13 @@ export const usuarios = [
   }
 ];
 
-export function realizaLogin(login, senha) {
-  let usuarioEncontrado = false;
-
-  usuarios.forEach((usuario, index) => {
+export function realizarLogin(login, senha) {
+  for (const usuario of usuarios) {
     if (usuario.login == login && usuario.senha == senha) {
-      usuarioEncontrado = true;
+      return 'Logado com sucesso.';
     }
-  });
-
-  if (usuarioEncontrado) {
-    return "Logado com sucesso.";
   }
-  return "Usuário não encontrado."
+  return 'Usuário não encontrado.';
 }
 
-console.log(realizaLogin('thiago.castilho', '1234'));
+console.log(realizarLogin('thiago.castilho', '1234'));
